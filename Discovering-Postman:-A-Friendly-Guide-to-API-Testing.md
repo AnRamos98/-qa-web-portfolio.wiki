@@ -1,11 +1,18 @@
 **What Exactly Is Postman?**
 Postman is an all-in-one API platform used not only by developers, but also by testers. It helps us build, test, and manage APIs in a simple and intuitive way.
+
 Sounds good, right?
+
 This amazing tool streamlines the entire API lifecycle by providing a clean, user-friendly interface where you can:
+
 •	Send and inspect HTTP requests
+
 •	Test API behavior using automated scripts
+
 •	Organize and document your work
+
 •	Collaborate easily with your team
+
 •	Monitor API performance over time
 
 In short: Postman makes working with APIs easier, faster, and much more pleasant,  whether you're a beginner or an experienced QA.
