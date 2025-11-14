@@ -6,13 +6,9 @@ Sounds good, right?
 This amazing tool streamlines the entire API lifecycle by providing a clean, user-friendly interface where you can:
 
 •	Send and inspect HTTP requests
-
 •	Test API behavior using automated scripts
-
 •	Organize and document your work
-
 •	Collaborate easily with your team
-
 •	Monitor API performance over time
 
 In short: Postman makes working with APIs easier, faster, and much more pleasant,  whether you're a beginner or an experienced QA.
@@ -26,8 +22,6 @@ First of all, we ’ll need to install Postman
 Just type “Postman” into Google’s search bar and click on the first link that appears,
 or go directly to their official website: https://www.postman.com/
 Once you're there, choose your operating system, select the correct system type, and the installer (.exe, .dmg, etc.) will start downloading automatically.
-
-
 
 
  
