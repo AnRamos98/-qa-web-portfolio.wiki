@@ -23,8 +23,8 @@ So, with that spirit in mind, let’s walk through how to use Postman, step by s
 
 First of all, we ’ll need to install Postman
 (of course!! otherwise we wouldn’t be able to do anything, and we wouldn’t be able to get our hands dirty like we love! 😄)
-Just type “Postman” into Google’s search bar and click on the first link that appears,
-or go directly to their official website: https://www.postman.com/
+
+Just type “Postman” into Google’s search bar and click on the first link that appears, or go directly to their official website: https://www.postman.com/
 Once you're there, choose your operating system, select the correct system type, and the installer (.exe, .dmg, etc.) will start downloading automatically.
 
 
@@ -32,11 +32,13 @@ Once you're there, choose your operating system, select the correct system type,
 
 After the installer has finished downloading, run it and follow the installation steps.
 You can safely go with the default settings, nothing complicated here.
+
 And… tcha-naaaam! 🎉
+
 Postman is installed, and you’re now ready to explore this powerful tool, test APIs, and hunt down even the most mysterious bugs.
 
 To show you how to use Postman, I’m going to use the Trello REST APIs as an example.
-Of course, you can use any other API you prefer,  the way we use Postman will be exactly the same.
+Of course, you can use any other API you prefer, the way we use Postman will be exactly the same.
 
 Before Anything Else: Create Your Trello Account
 Before we start playing with Trello’s REST API in Postman, you’ll need to have your own Trello account.
