@@ -6,6 +6,7 @@ Sounds good, right?
 This amazing tool streamlines the entire API lifecycle by providing a clean, user-friendly interface where you can:
 
 •	Send and inspect HTTP requests
+
 •	Test API behavior using automated scripts
 •	Organize and document your work
 •	Collaborate easily with your team
